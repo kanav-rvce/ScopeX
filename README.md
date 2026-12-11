@@ -221,4 +221,4 @@ This is an academic research prototype.
 
 ## Contributors
 
-Built as a team project. See the [commit history](https://github.com/kanav-rvce/ScopeX/commits/main). The original repository is [AaravJagga7/scope-x](https://github.com/AaravJagga7/scope-x).
+Built as a team project.
